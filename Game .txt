@@ -1,0 +1,16 @@
+Project Name: Number Guessing Game
+
+This project is developed using Python.
+
+Features:
+- Random number between 1 and 100
+- 7 attempts
+- Too High / Too Low hints
+- Input validation
+- Game Over message
+- Play Again option
+
+Technology Used:
+Python 3
+
+Thank you for reviewing my project.
